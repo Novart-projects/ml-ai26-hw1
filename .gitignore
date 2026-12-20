@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+cars_train.csv
+cars_test.csv
+HW1_files.zip
