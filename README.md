@@ -1,6 +1,6 @@
 # Оценка цены подержанного автомобиля
 
-[Открыть решение в Colab](https://colab.research.google.com/github/Novart-projects/ml-ai26-hw1/blob/main/HW1_Regression_with_inference_base.ipynb)
+[Открыть приложение в Streamlit](https://novart-projects-ml-ai26-hw1-app-2mpq3o.streamlit.app/) · [Открыть решение в Colab](https://colab.research.google.com/github/Novart-projects/ml-ai26-hw1/blob/main/HW1_Regression_with_inference_base.ipynb)
 
 Приложение оценивает цену автомобиля в индийских рупиях по десяти характеристикам. На тесте Ridge CV попадает в диапазон ±10% от реальной цены в 24.8% случаев.
 
